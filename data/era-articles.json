@@ -1,6 +1,27 @@
 {
- "retrieved": "2026-11-23T11:40+08:00",
+ "retrieved": "2026-11-30T12:08+08:00",
  "articles": [
+  {
+   "category": "Blog",
+   "title": "Where Affordability Remains: Analysing Singapore's Most Economical HDB Resale Transactions",
+   "slug": "where-affordability-remains",
+   "published": "2026-11-27T04:00:42Z",
+   "url": "https://www.era.com.sg/blogs/where-affordability-remains"
+  },
+  {
+   "category": "PressRelease",
+   "title": "Commentary on Tanjong Rhu Close GLS opening",
+   "slug": "commentary-on-tanjong-rhu-close-gls-opening",
+   "published": "2026-11-26T04:05:20Z",
+   "url": "https://www.era.com.sg/press-release/commentary-on-tanjong-rhu-close-gls-opening"
+  },
+  {
+   "category": "PressRelease",
+   "title": "Commentary on De Souza Avenue GLS opening",
+   "slug": "commentary-on-de-souza-avenue-gls-opening",
+   "published": "2026-11-26T04:01:02Z",
+   "url": "https://www.era.com.sg/press-release/commentary-on-de-souza-avenue-gls-opening"
+  },
   {
    "category": "PressRelease",
    "title": "Bigger homes, better living as two-thirds of Singaporeans surveyed  plan their next property purchase, ERA survey finds",
@@ -58,13 +79,6 @@
    "url": "https://www.era.com.sg/press-release/commentary-on-november-2026-bto-exercise-outcome"
   },
   {
-   "category": "PressRelease",
-   "title": "ERA and Ngee Ann Polytechnic partner to nurture students through industry, innovation and real-world learning",
-   "slug": "era-and-ngee-ann-polytechnic-partner-to-nurture-students-through-industry-innovation-and-real-world-learning",
-   "published": "2026-11-11T05:20:15Z",
-   "url": "https://www.era.com.sg/press-release/era-and-ngee-ann-polytechnic-partner-to-nurture-students-through-industry-innovation-and-real-world-learning"
-  },
-  {
    "category": "Research",
    "title": "3Q 2026 Landed Report: Landed Prices Rise 2.9% in 3Q 2026 Even as Transaction Volumes Eased",
    "slug": "3q-2026-landed-report-landed",
@@ -84,13 +98,6 @@
    "slug": "3q-2026-rental-report",
    "published": "2026-11-04T09:39:03Z",
    "url": "https://www.era.com.sg/research-articles/3q-2026-rental-report"
-  },
-  {
-   "category": "PressRelease",
-   "title": "Commentary on November 2026 BTO Sales Launch",
-   "slug": "commentary-on-november-2026-bto-sales-launch",
-   "published": "2026-11-04T05:24:33Z",
-   "url": "https://www.era.com.sg/press-release/commentary-on-november-2026-bto-sales-launch"
   },
   {
    "category": "Research",
@@ -119,13 +126,6 @@
    "slug": "where-are-the-opportunities-in-singapores-property-market",
    "published": "2026-10-16T09:05:51Z",
    "url": "https://www.era.com.sg/blogs/where-are-the-opportunities-in-singapores-property-market"
-  },
-  {
-   "category": "Blog",
-   "title": "In Land-Scarce Singapore, How Do We Find More Spaces for New Homes?",
-   "slug": "land-scarce-singapore",
-   "published": "2026-10-08T04:00:34Z",
-   "url": "https://www.era.com.sg/blogs/land-scarce-singapore"
   }
  ]
 }
