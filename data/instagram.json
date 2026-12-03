@@ -1,8 +1,17 @@
 {
  "account": "serene.leecc",
  "profile": "https://www.instagram.com/serene.leecc/",
- "updated": "2026-12-02T12:13:33Z",
+ "updated": "2026-12-03T16:15:02Z",
  "posts": [
+  {
+   "id": "6b0cd75f7409e3e862d0338b",
+   "url": "https://www.instagram.com/p/DgfI2h8m5HC/",
+   "caption": "Renting out your property? Get your tax sorted before 2027 🧾",
+   "sentAt": "2026-12-03T12:34:06.359Z",
+   "src": "https://sereneleeproperty.com/assets/ig/landlord-tax-dec-2026-1.jpg",
+   "type": "post",
+   "img": "assets/ig/feed/6b0cd75f7409e3e862d0338b.jpg"
+  },
   {
    "id": "6b0cd74c29c771e720f9b89b",
    "url": "https://www.instagram.com/p/DgZ_DdEIKTY/",
@@ -191,15 +200,6 @@
    "src": "https://sereneleeproperty.com/assets/lease-decay-infographic.jpg",
    "type": "post",
    "img": "assets/ig/feed/6ab3d62df912ec25ba61d9d3.jpg"
-  },
-  {
-   "id": "6ab3d62e61c6feefc7eeba52",
-   "url": "https://www.instagram.com/p/DdxfOv4FcNc/",
-   "caption": "Sell first or buy first? Get the order wrong and it can cost you months — or a forced rental in between.",
-   "sentAt": "2026-09-27T02:00:58.350Z",
-   "src": "https://sereneleeproperty.com/assets/sell-buy-first-guide-infographic.jpg",
-   "type": "post",
-   "img": "assets/ig/feed/6ab3d62e61c6feefc7eeba52.jpg"
   }
  ]
 }
