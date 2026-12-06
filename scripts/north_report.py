@@ -170,7 +170,7 @@ def build(m):
     hl = []
     c = pct(nat["sold"], nat["sold_ly"])
     hl.append(f"{nat['sold']:,} HDB flats were resold across Singapore in {month_label(m)}"
-              + (f", {updown(c)} on {month_label(ly)}" if c is not None else "")
+              + (f", {updown(c)} from {nat['sold_ly']:,} in {month_label(ly)}" if c is not None else "")
               + f". The busiest towns were {top5[0]['town']} ({top5[0]['sold']}), {top5[1]['town']} ({top5[1]['sold']}) and {top5[2]['town']} ({top5[2]['sold']}).")
     hl.append(f"{nat['million']} flats sold for $1 million or more (vs {nat['million_ly']} a year earlier). "
               f"Top sale: {deal_desc(top)}.")
@@ -195,7 +195,7 @@ def build(m):
                    + (f"; median ${priv['psf']:,.0f} psf" + (f", {updown(c2, 1)}" if c2 is not None else "") if priv["psf"] else "") + ".")
         if priv["new_units"]:
             phl.append(f"Developers sold {priv['new_units']:,} new private homes in {priv['label']}"
-                       + (f"; the most at {priv['top_new']['project']} ({priv['top_new']['units']} units)" if priv["top_new"] else "") + ".")
+                       + (f"; the most at {priv['top_new']['project']} ({priv['top_new']['units']:,} units)" if priv["top_new"] else "") + ".")
     camp = f"hdb-{m}"
     utm = f"utm_source=email&utm_medium=newsletter&utm_campaign={camp}"
     img_rel = f"assets/email/north-report-{m}.jpg"
