@@ -1,8 +1,17 @@
 {
  "account": "serene.leecc",
  "profile": "https://www.instagram.com/serene.leecc/",
- "updated": "2026-12-05T21:41:16Z",
+ "updated": "2026-12-06T21:36:35Z",
  "posts": [
+  {
+   "id": "6b0cd760ccd88670284db8a4",
+   "url": "https://www.instagram.com/p/Dgm3M3qFnak/",
+   "caption": "Same EC, different rules. It depends on when the land was sold 🏗️",
+   "sentAt": "2026-12-06T12:33:01.252Z",
+   "src": "https://sereneleeproperty.com/assets/ig/ec-rules-dec-2026-1.jpg",
+   "type": "post",
+   "img": "assets/ig/feed/6b0cd760ccd88670284db8a4.jpg"
+  },
   {
    "id": "6b0cd75f7409e3e862d0338b",
    "url": "https://www.instagram.com/p/DgfI2h8m5HC/",
@@ -191,15 +200,6 @@
    "src": "https://sereneleeproperty.com/assets/ig/mm-tampines-q3-2026.jpg",
    "type": "post",
    "img": "assets/ig/feed/6ac66dd734c83ad4924f2061.jpg"
-  },
-  {
-   "id": "6ab3d62df912ec25ba61d9d3",
-   "url": "https://www.instagram.com/p/Dd3tqMhFgo4/",
-   "caption": "Your HDB and your condo have the same hidden expiry date. Most owners never check it.",
-   "sentAt": "2026-09-29T12:03:01.145Z",
-   "src": "https://sereneleeproperty.com/assets/lease-decay-infographic.jpg",
-   "type": "post",
-   "img": "assets/ig/feed/6ab3d62df912ec25ba61d9d3.jpg"
   }
  ]
 }
