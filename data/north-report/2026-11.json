@@ -1,0 +1,171 @@
+{
+ "month": "2026-11",
+ "label": "November 2026",
+ "compare": "2025-11",
+ "data_to": "2026-11",
+ "complete": false,
+ "national": {
+  "sold": 1994,
+  "sold_ly": 1658,
+  "ft": {
+   "3": {
+    "n": 418,
+    "median": 440000.0,
+    "n_ly": 428,
+    "median_ly": 450000.0
+   },
+   "4": {
+    "n": 822,
+    "median": 625944.0,
+    "n_ly": 731,
+    "median_ly": 625888
+   },
+   "5": {
+    "n": 556,
+    "median": 755000.0,
+    "n_ly": 357,
+    "median_ly": 748000
+   },
+   "E": {
+    "n": 153,
+    "median": 900000,
+    "n_ly": 84,
+    "median_ly": 931500.0
+   }
+  },
+  "million": 196,
+  "million_ly": 120
+ },
+ "top_sale": {
+  "desc": "a 5-room flat at Blk 1D Cantonment Rd, Central Area (floor 46-48, 107 sqm) for $1,720,000",
+  "price": 1720000
+ },
+ "top5": [
+  {
+   "slug": "tampines",
+   "town": "Tampines",
+   "sold": 177,
+   "median4": 665500.0,
+   "n4": 74
+  },
+  {
+   "slug": "woodlands",
+   "town": "Woodlands",
+   "sold": 140,
+   "median4": 549000,
+   "n4": 59
+  },
+  {
+   "slug": "punggol",
+   "town": "Punggol",
+   "sold": 133,
+   "median4": 672000,
+   "n4": 63
+  },
+  {
+   "slug": "jurong-west",
+   "town": "Jurong West",
+   "sold": 125,
+   "median4": 530000,
+   "n4": 53
+  },
+  {
+   "slug": "sengkang",
+   "town": "Sengkang",
+   "sold": 114,
+   "median4": 667444.0,
+   "n4": 48
+  }
+ ],
+ "focus": {
+  "slug": "yishun",
+  "town": "Yishun",
+  "sold": 111,
+  "sold_ly": 119,
+  "ft": {
+   "3": {
+    "n": 26,
+    "median": 422500.0,
+    "n_ly": 38,
+    "median_ly": 432500.0
+   },
+   "4": {
+    "n": 50,
+    "median": 525500.0,
+    "n_ly": 62,
+    "median_ly": 557500.0
+   },
+   "5": {
+    "n": 21,
+    "median": 690000,
+    "n_ly": 11,
+    "median_ly": 715000
+   },
+   "E": {
+    "n": 12,
+    "median": 921944.0,
+    "n_ly": 4,
+    "median_ly": 945000.0
+   }
+  }
+ },
+ "highlights": [
+  "1,994 HDB flats were resold across Singapore in November 2026, up 20% on November 2025. The busiest towns were Tampines (177), Woodlands (140) and Punggol (133).",
+  "196 flats sold for $1 million or more (vs 120 a year earlier). Top sale: a 5-room flat at Blk 1D Cantonment Rd, Central Area (floor 46-48, 107 sqm) for $1,720,000.",
+  "Town in focus, Yishun: 111 resales; 4-room median $526k, down 5.7% on a year ago (50 deals vs 62). Medians mix flats of different ages, so check your own block."
+ ],
+ "private": {
+  "month": "2026-10",
+  "label": "October 2026",
+  "new_units": 1742,
+  "resales": 1074,
+  "psf": 1708.7125207603117,
+  "top_new": {
+   "project": "Thomson Reserve",
+   "units": 1029
+  },
+  "ly": {
+   "new_units": 2427,
+   "resales": 1245,
+   "psf": 1694.716435656058,
+   "top_new": {
+    "project": "Skye At Holland",
+    "units": 658
+   }
+  }
+ },
+ "private_highlights": [
+  "1,074 condo and EC resales in October 2026 (down 14% on a year ago); median $1,709 psf, up 0.8%.",
+  "Developers sold 1,742 new private homes in October 2026; the most at Thomson Reserve (1029 units)."
+ ],
+ "launches": {
+  "launched": [],
+  "coming": [
+   {
+    "name": "Wynwood Grand",
+    "district": "D25",
+    "date": "2027-01-31",
+    "status": "upcoming",
+    "url": "/new-launch/wynwood-grand"
+   },
+   {
+    "name": "One Chuan Grove",
+    "district": "D19",
+    "date": "2027-02-27",
+    "status": "upcoming",
+    "url": "/new-launch/one-chuan-grove"
+   },
+   {
+    "name": "The River Opus",
+    "district": "D10",
+    "date": "2027-02-28",
+    "status": "upcoming",
+    "url": "/new-launch/the-river-opus"
+   }
+  ]
+ },
+ "image": "https://sereneleeproperty.com/assets/email/north-report-2026-11.jpg",
+ "utm": "utm_source=email&utm_medium=newsletter&utm_campaign=hdb-2026-11",
+ "subject": "Singapore Property Updates, November 2026: 1,994 HDB resales, 196 at $1M+",
+ "preview_text": "HDB resale, private homes and new launches, plus a closer look at Yishun."
+}
