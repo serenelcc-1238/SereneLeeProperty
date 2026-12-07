@@ -1,6 +1,48 @@
 {
- "retrieved": "2026-11-30T12:08+08:00",
+ "retrieved": "2026-12-07T12:12+08:00",
  "articles": [
+  {
+   "category": "Blog",
+   "title": "Executive Condominiums in Transition: Why 2027 Could Be a Defining Year for the EC Market",
+   "slug": "executive-condominiums-in-transition",
+   "published": "2026-12-04T04:00:03Z",
+   "url": "https://www.era.com.sg/blogs/executive-condominiums-in-transition"
+  },
+  {
+   "category": "Research",
+   "title": "East Coast Road – Government Land Sale (GLS) Site Analysis",
+   "slug": "east-coast-road-gls-site-analysis",
+   "published": "2026-12-04T02:29:13Z",
+   "url": "https://www.era.com.sg/research-articles/east-coast-road-gls-site-analysis"
+  },
+  {
+   "category": "PressRelease",
+   "title": "Commentary on East Coast Road GLS Tender Closing",
+   "slug": "commentary-on-east-coast-road-gls-tender-closing",
+   "published": "2026-12-03T10:12:03Z",
+   "url": "https://www.era.com.sg/press-release/commentary-on-east-coast-road-gls-tender-closing"
+  },
+  {
+   "category": "Blog",
+   "title": "HDB Market in 2026: Policy Changes and Moderating Prices Improve Public Housing Accessibility for Singaporeans",
+   "slug": "hdb-market-in-2026",
+   "published": "2026-12-03T10:06:40Z",
+   "url": "https://www.era.com.sg/blogs/hdb-market-in-2026"
+  },
+  {
+   "category": "PressRelease",
+   "title": "Commentary on 1H2027 Government Land Sales (GLS) Programme",
+   "slug": "commentary-on-1h2027-government-land-sales-gls-programme",
+   "published": "2026-12-02T03:13:14Z",
+   "url": "https://www.era.com.sg/press-release/commentary-on-1h2027-government-land-sales-gls-programme"
+  },
+  {
+   "category": "PressRelease",
+   "title": "Commentary on HDB Requirements for Buying and Converting New Jumbo Flats",
+   "slug": "commentary-on-hdb-requirements-for-buying-and-converting-new-jumbo-flats",
+   "published": "2026-12-01T06:17:34Z",
+   "url": "https://www.era.com.sg/press-release/commentary-on-hdb-requirements-for-buying-and-converting-new-jumbo-flats"
+  },
   {
    "category": "Blog",
    "title": "Where Affordability Remains: Analysing Singapore's Most Economical HDB Resale Transactions",
@@ -44,13 +86,6 @@
    "url": "https://www.era.com.sg/research-articles/town-hall-link-offers-a-defining-opportunity-for-jurong-lake-district"
   },
   {
-   "category": "PressRelease",
-   "title": "Commentary on Town Hall Link GLS closing",
-   "slug": "commentary-on-town-hall-link-gls-closing",
-   "published": "2026-11-18T01:39:42Z",
-   "url": "https://www.era.com.sg/press-release/commentary-on-town-hall-link-gls-closing"
-  },
-  {
    "category": "Research",
    "title": "October 2026 Developers’ Sales: Sharp Rebound in New Home Transactions Kickstarts Final Quarter of the Year",
    "slug": "october-2026-developers-sales",
@@ -58,25 +93,11 @@
    "url": "https://www.era.com.sg/research-articles/october-2026-developers-sales"
   },
   {
-   "category": "PressRelease",
-   "title": "Commentary on October 2026 Monthly Developer Sales",
-   "slug": "commentary-on-october-2026-monthly-developer-sales",
-   "published": "2026-11-16T05:17:22Z",
-   "url": "https://www.era.com.sg/press-release/commentary-on-october-2026-monthly-developer-sales"
-  },
-  {
    "category": "Blog",
    "title": "February 2027 BTO Launch Preview: New Flats Coming to Bishan, Tampines, Tengah, and Toa Payoh!",
    "slug": "february-2027-bto-launch-preview",
    "published": "2026-11-13T02:16:16Z",
    "url": "https://www.era.com.sg/blogs/february-2027-bto-launch-preview"
-  },
-  {
-   "category": "PressRelease",
-   "title": "Commentary on November 2026 BTO Exercise Outcome",
-   "slug": "commentary-on-november-2026-bto-exercise-outcome",
-   "published": "2026-11-11T07:00:15Z",
-   "url": "https://www.era.com.sg/press-release/commentary-on-november-2026-bto-exercise-outcome"
   },
   {
    "category": "Research",
@@ -105,27 +126,6 @@
    "slug": "3q-2026-industrial-property-market",
    "published": "2026-11-02T06:42:47Z",
    "url": "https://www.era.com.sg/research-articles/3q-2026-industrial-property-market"
-  },
-  {
-   "category": "Blog",
-   "title": "Woodlands South’s Next Chapter: New Homes, Better Connectivity and Everyday Amenities",
-   "slug": "woodlands-souths-next-chapter-new-homes-better-connectivity-and-everyday-amenities",
-   "published": "2026-10-30T09:21:56Z",
-   "url": "https://www.era.com.sg/blogs/woodlands-souths-next-chapter-new-homes-better-connectivity-and-everyday-amenities"
-  },
-  {
-   "category": "Research",
-   "title": "Orchard Boulevard – Government Land Sale (GLS) Site Analysis",
-   "slug": "orchard-boulevard-government-land-sale-gls-site-analysis",
-   "published": "2026-10-30T01:45:30Z",
-   "url": "https://www.era.com.sg/research-articles/orchard-boulevard-government-land-sale-gls-site-analysis"
-  },
-  {
-   "category": "Blog",
-   "title": "Where Are The Opportunities In Singapore’s Property Market?",
-   "slug": "where-are-the-opportunities-in-singapores-property-market",
-   "published": "2026-10-16T09:05:51Z",
-   "url": "https://www.era.com.sg/blogs/where-are-the-opportunities-in-singapores-property-market"
   }
  ]
 }
