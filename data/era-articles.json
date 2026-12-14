@@ -1,6 +1,41 @@
 {
- "retrieved": "2026-12-07T12:12+08:00",
+ "retrieved": "2026-12-14T18:39+08:00",
  "articles": [
+  {
+   "category": "PressRelease",
+   "title": "Three Freehold Commercial Properties for Sale by Public Tender",
+   "slug": "three-freehold-commercial-properties-for-sale-by-public-tender",
+   "published": "2026-12-11T03:01:45Z",
+   "url": "https://www.era.com.sg/press-release/three-freehold-commercial-properties-for-sale-by-public-tender"
+  },
+  {
+   "category": "PressRelease",
+   "title": "Commentary on Berlayar Close GLS Tender Opening",
+   "slug": "commentary-on-berlayar-close-gls-tender-opening",
+   "published": "2026-12-10T04:14:57Z",
+   "url": "https://www.era.com.sg/press-release/commentary-on-berlayar-close-gls-tender-opening"
+  },
+  {
+   "category": "PressRelease",
+   "title": "Commentary on Holland Plain GLS Tender Opening",
+   "slug": "commentary-on-holland-plain-gls-tender-opening",
+   "published": "2026-12-10T04:12:21Z",
+   "url": "https://www.era.com.sg/press-release/commentary-on-holland-plain-gls-tender-opening"
+  },
+  {
+   "category": "Blog",
+   "title": "Thomson Through the Years: The Evolution of a Timeless Neighbourhood",
+   "slug": "thomson-through-the-years",
+   "published": "2026-12-09T04:00:24Z",
+   "url": "https://www.era.com.sg/blogs/thomson-through-the-years"
+  },
+  {
+   "category": "Blog",
+   "title": "Private Residential Market in 2026: A Year of Change",
+   "slug": "private-residential-market-in-2026",
+   "published": "2026-12-07T05:11:01Z",
+   "url": "https://www.era.com.sg/blogs/private-residential-market-in-2026"
+  },
   {
    "category": "Blog",
    "title": "Executive Condominiums in Transition: Why 2027 Could Be a Defining Year for the EC Market",
@@ -51,27 +86,6 @@
    "url": "https://www.era.com.sg/blogs/where-affordability-remains"
   },
   {
-   "category": "PressRelease",
-   "title": "Commentary on Tanjong Rhu Close GLS opening",
-   "slug": "commentary-on-tanjong-rhu-close-gls-opening",
-   "published": "2026-11-26T04:05:20Z",
-   "url": "https://www.era.com.sg/press-release/commentary-on-tanjong-rhu-close-gls-opening"
-  },
-  {
-   "category": "PressRelease",
-   "title": "Commentary on De Souza Avenue GLS opening",
-   "slug": "commentary-on-de-souza-avenue-gls-opening",
-   "published": "2026-11-26T04:01:02Z",
-   "url": "https://www.era.com.sg/press-release/commentary-on-de-souza-avenue-gls-opening"
-  },
-  {
-   "category": "PressRelease",
-   "title": "Bigger homes, better living as two-thirds of Singaporeans surveyed  plan their next property purchase, ERA survey finds",
-   "slug": "bigger-homes-better-living-as-two-thirds-of-singaporeans-surveyed-plan-their-next-property-purchase-era-survey-finds",
-   "published": "2026-11-22T16:00:12Z",
-   "url": "https://www.era.com.sg/press-release/bigger-homes-better-living-as-two-thirds-of-singaporeans-surveyed-plan-their-next-property-purchase-era-survey-finds"
-  },
-  {
    "category": "Blog",
    "title": "Navigating The Home Market Before 2026 Ends",
    "slug": "navigating-the-home-market-before-2026-ends",
@@ -93,25 +107,11 @@
    "url": "https://www.era.com.sg/research-articles/october-2026-developers-sales"
   },
   {
-   "category": "Blog",
-   "title": "February 2027 BTO Launch Preview: New Flats Coming to Bishan, Tampines, Tengah, and Toa Payoh!",
-   "slug": "february-2027-bto-launch-preview",
-   "published": "2026-11-13T02:16:16Z",
-   "url": "https://www.era.com.sg/blogs/february-2027-bto-launch-preview"
-  },
-  {
    "category": "Research",
    "title": "3Q 2026 Landed Report: Landed Prices Rise 2.9% in 3Q 2026 Even as Transaction Volumes Eased",
    "slug": "3q-2026-landed-report-landed",
    "published": "2026-11-11T03:15:45Z",
    "url": "https://www.era.com.sg/research-articles/3q-2026-landed-report-landed"
-  },
-  {
-   "category": "Blog",
-   "title": "A Guide to Singapore’s New Launches in 1H 2027",
-   "slug": "a-guide-to-singapores-new-launches-in-1h-2027",
-   "published": "2026-11-06T04:29:19Z",
-   "url": "https://www.era.com.sg/blogs/a-guide-to-singapores-new-launches-in-1h-2027"
   },
   {
    "category": "Research",
