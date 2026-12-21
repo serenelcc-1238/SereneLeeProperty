@@ -1,6 +1,41 @@
 {
- "retrieved": "2026-12-14T18:39+08:00",
+ "retrieved": "2026-12-21T09:59+08:00",
  "articles": [
+  {
+   "category": "Blog",
+   "title": "More changes afoot in the Year of the Fire Goat",
+   "slug": "more-changes-afoot-in-the-year-of-the-fire-goat",
+   "published": "2026-12-21T01:46:14Z",
+   "url": "https://www.era.com.sg/blogs/more-changes-afoot-in-the-year-of-the-fire-goat"
+  },
+  {
+   "category": "PressRelease",
+   "title": "Commentary on Admiralty Walk (EC) GLS Closing",
+   "slug": "commentary-on-admiralty-walk-ec-gls-closing",
+   "published": "2026-12-17T09:39:47Z",
+   "url": "https://www.era.com.sg/press-release/commentary-on-admiralty-walk-ec-gls-closing"
+  },
+  {
+   "category": "Blog",
+   "title": "Hidden Gems Near Popular Neighbourhoods",
+   "slug": "hidden-gems-near-popular-neighbourhoods",
+   "published": "2026-12-17T04:00:46Z",
+   "url": "https://www.era.com.sg/blogs/hidden-gems-near-popular-neighbourhoods"
+  },
+  {
+   "category": "Research",
+   "title": "November 2026 Developers’ Sales: Recently Launched Projects Continue to Perform, Backed by Steady Demand in RCR",
+   "slug": "november-2026-developers-sales-recently-launched-projects-continue-to-perform-backed-by-steady-demand-in-rcr",
+   "published": "2026-12-16T02:43:59Z",
+   "url": "https://www.era.com.sg/research-articles/november-2026-developers-sales-recently-launched-projects-continue-to-perform-backed-by-steady-demand-in-rcr"
+  },
+  {
+   "category": "PressRelease",
+   "title": "Commentary on November 2026 Monthly Developer Sales",
+   "slug": "commentary-on-november-2026-monthly-developer-sales",
+   "published": "2026-12-15T05:16:04Z",
+   "url": "https://www.era.com.sg/press-release/commentary-on-november-2026-monthly-developer-sales"
+  },
   {
    "category": "PressRelease",
    "title": "Three Freehold Commercial Properties for Sale by Public Tender",
@@ -65,34 +100,6 @@
    "url": "https://www.era.com.sg/blogs/hdb-market-in-2026"
   },
   {
-   "category": "PressRelease",
-   "title": "Commentary on 1H2027 Government Land Sales (GLS) Programme",
-   "slug": "commentary-on-1h2027-government-land-sales-gls-programme",
-   "published": "2026-12-02T03:13:14Z",
-   "url": "https://www.era.com.sg/press-release/commentary-on-1h2027-government-land-sales-gls-programme"
-  },
-  {
-   "category": "PressRelease",
-   "title": "Commentary on HDB Requirements for Buying and Converting New Jumbo Flats",
-   "slug": "commentary-on-hdb-requirements-for-buying-and-converting-new-jumbo-flats",
-   "published": "2026-12-01T06:17:34Z",
-   "url": "https://www.era.com.sg/press-release/commentary-on-hdb-requirements-for-buying-and-converting-new-jumbo-flats"
-  },
-  {
-   "category": "Blog",
-   "title": "Where Affordability Remains: Analysing Singapore's Most Economical HDB Resale Transactions",
-   "slug": "where-affordability-remains",
-   "published": "2026-11-27T04:00:42Z",
-   "url": "https://www.era.com.sg/blogs/where-affordability-remains"
-  },
-  {
-   "category": "Blog",
-   "title": "Navigating The Home Market Before 2026 Ends",
-   "slug": "navigating-the-home-market-before-2026-ends",
-   "published": "2026-11-20T09:19:56Z",
-   "url": "https://www.era.com.sg/blogs/navigating-the-home-market-before-2026-ends"
-  },
-  {
    "category": "Research",
    "title": "Town Hall Link White Site offers a defining opportunity for Jurong Lake District",
    "slug": "town-hall-link-offers-a-defining-opportunity-for-jurong-lake-district",
@@ -119,13 +126,6 @@
    "slug": "3q-2026-rental-report",
    "published": "2026-11-04T09:39:03Z",
    "url": "https://www.era.com.sg/research-articles/3q-2026-rental-report"
-  },
-  {
-   "category": "Research",
-   "title": "3Q 2026 Industrial Property Market: AI Demand Sustains Industrial Market Growth Despite Occupancy Moderation",
-   "slug": "3q-2026-industrial-property-market",
-   "published": "2026-11-02T06:42:47Z",
-   "url": "https://www.era.com.sg/research-articles/3q-2026-industrial-property-market"
   }
  ]
 }
